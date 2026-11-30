@@ -25,6 +25,10 @@ Use OGG audio throughout RPG Maker MV deployments without maintaining a duplicat
 
 The plugin makes RPG Maker MV resolve audio files with the `.ogg` extension for all deployments. It does not convert audio files; provide OGG files in your project.
 
+## Support development
+
+This plugin is open source. If it saves you time, you can support ongoing work through [GitHub Sponsors](https://github.com/sponsors/SpaceFoon).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
