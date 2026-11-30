@@ -9,11 +9,9 @@
  * =======================================================
  * License: The MIT License
  * =======================================================
- * Copyright 2024 Fugahagen
- * This plugin is released under MIT license.
- * http://opensource.org/licenses/mit-license.php
- * If you violate the license agreement your mother will
- * die in her sleep tonight! All protections nulled!
+ * Copyright (c) 2026 SpaceFoon
+ * This plugin is released under the MIT license. See the LICENSE file.
+ * https://opensource.org/license/mit
  */
 
 // Overwrite function from rpg_managers.js line 1568
